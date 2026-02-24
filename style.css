@@ -1,0 +1,88 @@
+body{
+    margin: 0;
+    font-family:cursive;
+    background-color: #F5F5DC;
+    margin: 20px;
+}
+.header{
+    background-color: #6F4E37;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    
+}
+.nav{
+    display: flex;
+    gap: 20px;
+   
+}
+spam{
+    color: #3E2723;
+}
+.nav a{
+    text-decoration: none;
+    color: #3E2723;
+}
+.nav a:hover{
+    color: #3E2723;
+    transform: scale(1.05);
+    transition: 2s;
+
+}
+.home{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+
+}
+.parag{
+    font-size: 24px;
+    
+}
+.home img{
+    border-radius: 20px;
+}
+.cards{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 10px;
+    gap: 10px;
+    
+}
+.card{
+    border: 3px solid #3E2723;
+    border-radius: 20px;
+    padding: 10px;
+    
+    
+}
+.imgs{
+    border-radius: 20px;
+}
+.about{
+    text-align: center;
+}
+.but {
+    margin:0 60px;
+    background-color:#3E2723 ;
+    padding: 5px;
+    border-radius: 10px;
+
+}
+.but span{
+    color: #F5F5DC;
+
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+
+

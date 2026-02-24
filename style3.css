@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    font-family:cursive;
+    background-color: #F5F5DC;
+    margin: 20px;
+}
+.card{
+   text-align: center;
+   border: 2px solid #3E2723;
+   width: 500px;
+   margin: 0 auto;
+   border-radius: 20px;
+
+
+}
+img{
+    border-radius: 20px;
+    margin: 10px;
+
+}
+form{
+    
+    text-align: center;
+    
+}
+input{
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    
+    
+}
+.btn{
+    padding:5px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: #3E2723;
+}
+.btn span{
+    color: aliceblue;
+}
